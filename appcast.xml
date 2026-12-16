@@ -6,6 +6,19 @@
     <description>Beam release feed</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.8</title>
+      <pubDate>Wed, 16 Dec 2026 07:36:40 +0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+      <description><![CDATA[Window can now be moved and resized (drag it, or drag its side edges); Beam remembers where you put it. Reset Window Position in the menu bar menu.
+Fixes percent math: $60 - 5% now gives $57 (was $55), also with words like "$60 subs - 5% fee".
+Date math accepts labels: "6/15 - 6 weeks in dc - 7 days labeling".]]></description>
+      <enclosure
+        url="https://github.com/moshed/Beam/releases/download/v1.0.8/Beam.zip"
+        type="application/octet-stream"
+        sparkle:edSignature="h+gXFPXcnEnVwqQOXlZ+SgAiZObyHPjErktfh3BwCm0Q1Yn/ts+VgtQcvAA2gDBbCNPJiHI50hJViBqQ2FdaDg==" length="2465153"/>
+    </item>
+    <item>
       <title>Version 1.0.7</title>
       <pubDate>Mon, 27 Jul 2026 22:53:59 +0000</pubDate>
       <sparkle:version>8</sparkle:version>
